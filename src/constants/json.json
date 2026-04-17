@@ -1,0 +1,120 @@
+{
+  "sidebar": {
+    "main": ["Início", "Shorts", "Inscrições"],
+    "subscriptions": [
+      "renyan",
+      "more renyan",
+      "neokCS",
+      "TDM_Heyzeus",
+      "FURIA",
+      "ohpixel",
+      "Sparkles"
+    ],
+    "you": [
+      "Histórico",
+      "Playlists",
+      "Assistir mais tarde",
+      "Vídeos com 'Gostei'",
+      "Seus vídeos",
+      "Downloads"
+    ],
+    "explore": ["Shopping", "Música", "Filmes"]
+  },
+
+  "topBar": {
+    "logo": "YouTube BR",
+    "searchPlaceholder": "Pesquisar",
+    "icons": ["criar", "notificações", "perfil"]
+  },
+
+  "categories": [
+    "Tudo",
+    "Jogos",
+    "Balatro",
+    "Counter-Strike 2",
+    "Música",
+    "Genshin Impact",
+    "Mixes",
+    "Código-fonte",
+    "Sistema operacional",
+    "Buscraft",
+    "C++",
+    "Forja",
+    "Python",
+    "Substâncias",
+    "Invenção",
+    "Hardware de computador",
+    "Culinária japonesa",
+    "Assar",
+    "Enviados recentemente"
+  ],
+
+  "videos": [
+    {
+      "title": "QUASE MORRI NO MEIO DA PARTIDA...",
+      "channel": "FURIA",
+      "views": "10 mil visualizações",
+      "publishedAt": "há 1 dia",
+      "duration": "13:19",
+      "thumbnailType": "gameplay",
+      "hasCaptions": true
+    },
+    {
+      "title": "Making chocolate from scratch to feed an addiction",
+      "channel": "NileBlue",
+      "views": "10 mi de visualizações",
+      "publishedAt": "há 3 anos",
+      "duration": "35:28",
+      "thumbnailType": "food"
+    },
+    {
+      "title": "Mix de The Weeknd, Madonna, Playboi Carti - Popular",
+      "channel": "VEVO",
+      "views": "Mix",
+      "publishedAt": "",
+      "duration": null,
+      "thumbnailType": "music"
+    },
+    {
+      "title": "IT'S TURTLE BEAN WITH A STEEL CHAIR!!!",
+      "channel": "Rofle Lite",
+      "views": "5,2 mil visualizações",
+      "publishedAt": "há 2 horas",
+      "duration": "1:02:49",
+      "thumbnailType": "meme"
+    }
+  ],
+
+  "shorts": [
+    {
+      "title": "MARMITEX DE CHURRASCO MISTO POR 30,00 REAIS",
+      "views": null,
+      "thumbnailType": "food"
+    },
+    {
+      "title": "Carnaval por John Michael Howell",
+      "views": "2,8 mi de visualizações",
+      "thumbnailType": "anime"
+    },
+    {
+      "title": "Provamos o hambúrguer mais caro de SP",
+      "views": null,
+      "thumbnailType": "food"
+    },
+    {
+      "title": "ALMOÇO RÁPIDO COM CALABRESA",
+      "views": "227 mil visualizações",
+      "thumbnailType": "food"
+    },
+    {
+      "title": "PRIMEIRA VEZ COMENDO COSTELA DE TAMBAQUI",
+      "views": "781 mil visualizações",
+      "thumbnailType": "food"
+    },
+    {
+      "title": "JUST ACT LIKE YOU BELONG",
+      "views": null,
+      "thumbnailType": "gameplay"
+    }
+  ]
+}

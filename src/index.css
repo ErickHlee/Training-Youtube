@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --element-color: #222222;
+  --body-color: #0F0F0F;
+  --red-color: #FF0033;
+  --border-color: #303030;
+  --placeholder-color: #5E5E5E;
+  --hover-color: #222222;
+}
+
+body {
+  background-color: var(--body-color);
+  overflow-x: hidden; 
+}
+
+.white-text {
+  @apply text-white font-semibold;
+}
+
+.button-hover {
+  @apply rounded-full hover:bg-[var(--hover-color)] transition ease-in-out duration-200 p-2;
+}
